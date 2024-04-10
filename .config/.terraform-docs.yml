@@ -1,3 +1,5 @@
+header-from: ./.config/header.md
+
 version: ""
 
 formatter: markdown table
@@ -5,6 +7,8 @@ formatter: markdown table
 name: terraform-aws-limits-monitor
 
 content: |-
+  {{ .Header }}
+
   # terraform-aws-limits-monitor
   
   GitHub: [StratusGrid/terraform-aws-limits-monitor](https://github.com/StratusGrid/terraform-aws-limits-monitor)
@@ -45,6 +49,7 @@ content: |-
 
 sections:
   show:
+    - header
     - requirements
     - resources
     - inputs
