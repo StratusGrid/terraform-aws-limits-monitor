@@ -8,5 +8,8 @@ resource "aws_cloudformation_stack" "limit_monitor_slack" {
     SlackHookURL = var.slackhookurl
   }
   capabilities = ["CAPABILITY_IAM"]
-  template_url = "https://s3.amazonaws.com/solutions-reference/limit-monitor/latest/limit-monitor.template"
+
+  # Upstream: https://s3.amazonaws.com/solutions-reference/limit-monitor/v5.3.5/limit-monitor.template
+  # For upgrades, replace the version in the URL and preserve SummaryDDB deletion protection.
+  template_body = jsonencode(jsondecode(file("${path.module}/templates/limit-monitor-v5.3.5.json")))
 }

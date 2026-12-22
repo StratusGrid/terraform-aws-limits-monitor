@@ -83,7 +83,7 @@ module "aws_limits" {
 |------|-------------|------|---------|:--------:|
 | <a name="input_accountlist"></a> [accountlist](#input\_accountlist) | List of comma-separated and double-quoted account numbers to monitor. If you leave this parameter blank, the solution will only monitor limits in the primary account. If you enter multiple secondary account IDs, you must also provide the primary account ID in this parameter. | `string` | `""` | no |
 | <a name="input_email"></a> [email](#input\_email) | The email address to subscribe for SNS limit alert messages, leave blank if SNS alerts not needed. | `string` | `""` | no |
-| <a name="input_input_tags"></a> [input\_tags](#input\_input\_tags) | Map of tags to apply to resources | `map(string)` | <pre>{<br>  "Developer": "StratusGrid",<br>  "Provisioner": "Terraform"<br>}</pre> | no |
+| <a name="input_input_tags"></a> [input\_tags](#input\_input\_tags) | Map of tags to apply to resources | `map(string)` | <pre>{<br/>  "Developer": "StratusGrid",<br/>  "Provisioner": "Terraform"<br/>}</pre> | no |
 | <a name="input_slackchannel"></a> [slackchannel](#input\_slackchannel) | SSM parameter key for the Slack channel. Leave blank if you do not wish to receive Slack notifications. | `string` | `""` | no |
 | <a name="input_slackhookurl"></a> [slackhookurl](#input\_slackhookurl) | SSM parameter key for incoming Slack web hook URL. Leave blank if you do not wish to receive Slack notifications. | `string` | `""` | no |
 
